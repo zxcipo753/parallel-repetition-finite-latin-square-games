@@ -1,0 +1,2 @@
+4fd7dce96d82299aa907dc21be0c274cd3dbd51209d96aca1bf6cdae0d303bb2  parallel-repetition-finite-latin-square-games-source.tar.gz
+501166eae489ba7476209bc8f32befdfb67da00cdc5efbd6477d576b575b8c40  parallel-repetition-finite-latin-square-games.pdf

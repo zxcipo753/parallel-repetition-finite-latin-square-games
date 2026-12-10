@@ -1,0 +1,30 @@
+{
+  "title": "Polynomial Parallel Repetition for Three-Player Games on Finite Latin-Square Supports",
+  "version": "1.0.0",
+  "publication_date": "2026-12-11",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    }
+  ],
+  "description": "<p>Let the questions of a classical three-player game be the row, column and entry of a finite Latin square. For any law positive on every cell, any finite answer alphabets and any predicate of one-round value less than one, the probability of winning all <i>n</i> independent rounds is at most <i>n</i><sup>−c</sup> for some game-dependent <i>c</i> &gt; 0 and all sufficiently large <i>n</i>. Each player may use its entire question word.</p><p>The row permutation group gives exponential tensor decay away from the characters of the maximal abelian quotient. Sections of the quotient equations preserve designated raw coordinates and yield an exact local simulation after conditioning. The resulting energy increment bounds conditional loss on product events. On uniform tables with trivial maximal abelian quotient, a nonzero discrepancy from the product of means forces a common influential coordinate at logarithmic degree.</p>",
+  "keywords": [
+    "parallel repetition",
+    "multiplayer games",
+    "Latin squares",
+    "finite loops",
+    "abelian quotients",
+    "Fourier analysis"
+  ]
+}
